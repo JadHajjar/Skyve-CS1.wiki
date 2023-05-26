@@ -13,6 +13,10 @@
 # Linux
 `/users/<USERNAME>/Library/Application\ Support/Steam/steamapps/common/Cities_Skylines/Cities_Loader.sh %command%`
 
+
+***
+
+
 **You'll need to adjust the paths appropriately based on where you have Cities installed**
 
 ![Preview of the steam window where the option should go](https://imgur.com/kVRrpYU.png)
