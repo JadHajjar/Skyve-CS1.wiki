@@ -8,10 +8,10 @@
 `"C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities.exe" %command%`
 
 # macOS
-`/home/<USERNAME>/.steam/steam/steamapps/common/Cities_Skylines/Cities_Loader.sh %command%`
+`/users/<USERNAME>/Library/Application\ Support/Steam/steamapps/common/Cities_Skylines/Cities_Loader.sh %command%`
 
 # Linux
-`/users/<USERNAME>/Library/Application\ Support/Steam/steamapps/common/Cities_Skylines/Cities_Loader.sh %command%`
+`/home/<USERNAME>/.steam/steam/steamapps/common/Cities_Skylines/Cities_Loader.sh %command%`
 
 
 ***
